@@ -18,6 +18,8 @@ namespace DemoConsole
         static void Main(string[] args)
         {
             Console.WriteLine("Test for Git");
+                        Console.WriteLine("Test for Git 2");
+
         }
     }
 }
